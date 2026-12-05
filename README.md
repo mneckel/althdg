@@ -38,7 +38,6 @@ The REYAX RYS352A datasheet specifies a 6-pin Molex 53261-0671 connector with \+
 • Units with through-hole pin headers mirror pins 1–6 alongside additional ground pins for PCB mounting.
 
 ## LCD
-
 **waveshare 1.8inch LCD Display** Module for Raspberry Pi Pico Microcontroller Board,160×128 Resolution 65K RGB Colors Display TFT Screen,SPI Interface  
 [https\://www\.waveshare.com/pico-lcd-1.8.htm](https://www.waveshare.com/pico-lcd-1.8.htm)
 
@@ -57,16 +56,6 @@ Embedded ST7735S Driver, Using SPI Bus
 Comes with Raspberry Pi Pico C/C++ and MicroPython Demo2.Raspberry Pi Pico Header Compatibility  
 Onboard Female Pin Header For Direct Attaching To Raspberry Pi Pico
 
-Programming with MicroPython (Thonny)
-
-1. **Connect hardware:** Seat the [Pico](https://www.google.com/search?ibp=oshop&prds=pvt:hg,pvo:29,mid:576462728251095754,imageDocid:11461493496891024893,gpcid:2577073382581631357,headlineOfferDocid:9010599854779359235,catalogid:12327141512436807251,productDocid:4360344797628589688,rds:PC_2577073382581631357%7CPROD_PC_2577073382581631357&q=product&sa=X&ved=2ahUKEwiW_PSJjZKYAxUNfzIDHcVeBy0Qxa4PegoIAggACAAIGxAD) (or Pico 2\) onto the module's female header pins (make sure male headers are soldered onto your [Pico](https://www.google.com/search?ibp=oshop&prds=pvt:hg,pvo:29,mid:576462728251095754,imageDocid:11461493496891024893,gpcid:2577073382581631357,headlineOfferDocid:9010599854779359235,catalogid:12327141512436807251,productDocid:4360344797628589688,rds:PC_2577073382581631357%7CPROD_PC_2577073382581631357&q=product&sa=X&ved=2ahUKEwiW_PSJjZKYAxUNfzIDHcVeBy0Qxa4PegoIAggACAAIGxAE) if needed). Plug the [Pico](https://www.google.com/search?ibp=oshop&prds=pvt:hg,pvo:29,mid:576462728251095754,imageDocid:11461493496891024893,gpcid:2577073382581631357,headlineOfferDocid:9010599854779359235,catalogid:12327141512436807251,productDocid:4360344797628589688,rds:PC_2577073382581631357%7CPROD_PC_2577073382581631357&q=product&sa=X&ved=2ahUKEwiW_PSJjZKYAxUNfzIDHcVeBy0Qxa4PegoIAggACAAIGxAF) into your computer via USB. \[[1](https://www.instructables.com/WaveShare-Pico-LCD-18-Display-Workout/), [2](https://www.waveshare.com/wiki/RP2350-Touch-AMOLED-1.8), [3](https://www.waveshare.com/pico-lcd-1.8.htm), [4](https://www.waveshare.com/wiki/Pico-LCD-1.8)\]  
-2. **Get the demo files:** Download and extract Waveshare's Pico demo archive from the Waveshare Pico LCD 1.8 Wiki. \[[1](https://m.media-amazon.com/images/I/C1HnGEsD7SL.pdf?ref=dp_product_quick_view), [2](https://www.waveshare.com/wiki/Pico-LCD-1.8)\]  
-3. **Configure Thonny:**  
-   * Open Thonny and go to **Tools \> Options... \> Interpreter**.  
-   * Select **MicroPython (Raspberry Pi Pico)** and choose your Pico's serial port. \[[1](https://www.waveshare.com/wiki/RP2350-Touch-AMOLED-1.8), [2](https://www.waveshare.com/wiki/Pico-LCD-1.8)\]  
-4. **Upload & run:**  
-   * In Thonny's file view, upload the display driver and example script to the Pico, or open python/Pico-LCD-1.8/Pico-LCD-1.8.py directly and run it.  
-   * Note: Because the display retains prior screen data, clear the screen before drawing new text or graphics. \[[1](https://www.youtube.com/watch?v=UJjAryNI9fs&t=237), [2](https://www.waveshare.com/wiki/Pico-LCD-1.8)\]
 
 ### **Wiring Reference (Raspberry Pi Pico 2\)**
 
