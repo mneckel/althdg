@@ -15,7 +15,7 @@ Lon DD mm.mmmW
 
 ## Raspberry Pi Pico 2
 
-The paraoid should buy the one with no WiFi or BTLE.
+Must buy the one with the headers soldered on. The paraoid should buy the one with no WiFi or BTLE as well.
 
 * [Home page for RaspberryPi Pico 2](https://www.raspberrypi.com/products/raspberry-pi-pico-2/)  
 * [https\://www\.amazon.com/dp/B0DG3QPQCT](https://www.amazon.com/dp/B0DG3QPQCT)
@@ -58,6 +58,7 @@ Onboard Female Pin Header For Direct Attaching To Raspberry Pi Pico
 
 
 ### **Wiring Reference (Raspberry Pi Pico 2\)**
+The entire Pico 2 plugs into the Waveshare 1.8" .
 
 | Component | Signal | Pico 2 Pin | Notes |
 | :---- | :---- | :---- | :---- |
