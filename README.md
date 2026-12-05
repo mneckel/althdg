@@ -77,7 +77,7 @@ Programming with MicroPython (Thonny)
 |  | CS | GP13 (Pin 17\) | Chip select |
 |  | DC (A0) | GP14 (Pin 19\) | Data / Command |
 |  | RST | GP15 (Pin 20\) | Reset |
-| **RYS352A GNSS Module ** | VCC | 3V3(OUT) | 3.3V power |
+| **RYS352A GNSS Module** | VCC | 3V3(OUT) | 3.3V power |
 |  | GND | GND | Common ground |
 |  | TX | GP5 (Pin 7\) | UART1 RX (GPS TX $\rightarrow$ Pico RX) |
 |  | RX | GP4 (Pin 6\) | UART1 TX (Pico TX $\rightarrow$ GPS RX) |
