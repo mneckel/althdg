@@ -4,7 +4,7 @@ Script Name: althdg.py
 Description: Display alt, heading with coordinates and speed
 Author: Matt Eckelman
 Created: 2026-12-01
-Version: 2.1
+Version: 2.3
 Usage: python3 on Raspberry Pi Pico
 """
 
@@ -20,7 +20,7 @@ MOSI = 11
 SCK = 10
 CS = 9
 METERS_TO_FEET = 3.28084
-USE_ELLIPSOID_HEIGHT = True   # True -> adds GGA geoid separation (parts[11])
+USE_ELLIPSOID_HEIGHT = False   # True -> adds GGA geoid separation (parts[11])
 ELEV_OFFSET_FT = 0.0         # Optional manual offset in feet (e.g., 80 or -80)
 ELEV_WINDOW_SIZE = 5         # Number of recent fixes to average
 MIN_MOVING_MPH = 2.0         # Clamp stationary GNSS speed jitter below 2.0 mph
@@ -243,7 +243,7 @@ def _nmea_to_ddmmm(val_str, hemi):
 def show_boot_screen(lcd, cyan):
     lcd.fill(lcd.BLACK)
     lcd.text_scaled("ALTHDG", 4, 16, cyan, scale=2)
-    lcd.text("v2.1 GPS NAV", 4, 48, lcd.WHITE)
+    lcd.text("v2.3 GPS NAV", 4, 48, lcd.WHITE)
     lcd.text("MattE Labs", 4, 72, lcd.GREEN)
     lcd.show()
     time.sleep_ms(3000)
@@ -322,7 +322,7 @@ def main():
     lcd.fill(lcd.BLACK)
     lcd.show()
 
-    uart = UART(1, baudrate=9600, tx=Pin(4), rx=Pin(5), timeout=50)
+    uart = UART(1, baudrate=115200, tx=Pin(4), rx=Pin(5), timeout=50)
     
     gps = {
         "has_fix": False,
@@ -358,7 +358,7 @@ def main():
         lcd.text(lon_str, 4, 100, lcd.WHITE)
         lcd.show()
 
-        time.sleep_ms(1000)
+        time.sleep_ms(500)
 
 
 if __name__ == "__main__":
