@@ -1,5 +1,5 @@
 # althdg
-Project for Altitude and Heading
+Project for Altitude and Heading. Instant on when you power on the vehicle, gets a fix in a couple seconds. No transmit, no WiFi
 
 
 # GNSS Nav Display
@@ -14,6 +14,8 @@ Lon DD mm.mmmW
 # Hardware
 
 ## Raspberry Pi Pico 2
+
+The paraoid should buy the one with no WiFi or BTLE.
 
 * [Home page for RaspberryPi Pico 2](https://www.raspberrypi.com/products/raspberry-pi-pico-2/)  
 * [https\://www\.amazon.com/dp/B0DG3QPQCT](https://www.amazon.com/dp/B0DG3QPQCT)
