@@ -18,7 +18,7 @@ Lon DD mm.mmmW
 * [Home page for RaspberryPi Pico 2](https://www.raspberrypi.com/products/raspberry-pi-pico-2/)  
 * [https\://www\.amazon.com/dp/B0DG3QPQCT](https://www.amazon.com/dp/B0DG3QPQCT)
 
-## GPS
+## GNSS Module
 
 RYS352A \+3.3V UART interface GPS GLONASS Galileo BeiDou GNSS antenna module  
 [https\://reyax.com/product/GPS-GNSS/RYS352A](https://reyax.com/product/GPS-GNSS/RYS352A)
@@ -77,7 +77,7 @@ Programming with MicroPython (Thonny)
 |  | CS | GP13 (Pin 17\) | Chip select |
 |  | DC (A0) | GP14 (Pin 19\) | Data / Command |
 |  | RST | GP15 (Pin 20\) | Reset |
-| **GY-NEO6MV2 GPS** | VCC | 3V3(OUT) | 3.3V power |
+| **RYS352A GNSS Module ** | VCC | 3V3(OUT) | 3.3V power |
 |  | GND | GND | Common ground |
 |  | TX | GP5 (Pin 7\) | UART1 RX (GPS TX $\rightarrow$ Pico RX) |
 |  | RX | GP4 (Pin 6\) | UART1 TX (Pico TX $\rightarrow$ GPS RX) |
