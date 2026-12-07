@@ -58,18 +58,18 @@ Onboard Female Pin Header For Direct Attaching To Raspberry Pi Pico
 
 
 ### **Wiring Reference (Raspberry Pi Pico 2\)**
-The entire Pico 2 plugs into the Waveshare 1.8" .
+The entire Pico 2 plugs into the Waveshare 1.8". No need to solder connections from the Pico to the Waveshare 1.8".
 
 | Component | Signal | Pico 2 Pin | Notes |
 | :---- | :---- | :---- | :---- |
-| **Waveshare 1.8" LCD** | VCC / BL | 3V3(OUT) (Pin 36\) | 3.3V logic |
+| **Waveshare 1.8" LCD** | VCC / BL | 3V3(OUT) (Pin 36\) | 3.3V power |
 |  | GND | GND | Common ground |
 |  | SCK (SCL) | GP10 (Pin 14\) | SPI1 SCK |
 |  | SDA (MOSI) | GP11 (Pin 15\) | SPI1 TX |
 |  | CS | GP13 (Pin 17\) | Chip select |
 |  | DC (A0) | GP14 (Pin 19\) | Data / Command |
 |  | RST | GP15 (Pin 20\) | Reset |
-| **RYS352A GNSS Module** | VCC | 3V3(OUT) | 3.3V power |
-|  | GND | GND | Common ground |
+| **RYS352A GNSS Module** | VCC | 3V3(OUT) (Pin 36\)| 3.3V power |
+|  | GND | GND (Pin 38\) | Common ground |
 |  | TX | GP5 (Pin 7\) | UART1 RX (GPS TX $\rightarrow$ Pico RX) |
 |  | RX | GP4 (Pin 6\) | UART1 TX (Pico TX $\rightarrow$ GPS RX) |
