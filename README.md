@@ -7,9 +7,9 @@ Project for Altitude and Heading. Instant on when you power on the vehicle, gets
 A display like this:  
 **HDG:122**           
 **4882ft**  
-55.0 mph  
-Lat DD mm.mmmN  
-Lon DD mm.mmmW
+<sub>55.0 mph</sub>  
+<sub>Lat DD mm.mmmN</sub>  
+<sub>Lon DD mm.mmmW</sub>  
 
 # Hardware
 
@@ -73,3 +73,7 @@ The entire Pico 2 plugs into the Waveshare 1.8". No need to solder connections f
 |  | GND | GND (Pin 38\) | Common ground |
 |  | TX | GP5 (Pin 7\) | UART1 RX (GPS TX $\rightarrow$ Pico RX) |
 |  | RX | GP4 (Pin 6\) | UART1 TX (Pico TX $\rightarrow$ GPS RX) |
+
+## User Notes
+1. A green LED on the GNSS module will flash when this a fix.
+2. The GNSS module module acquires a fix pretty fast. If it doesn't have on in 60 seconds, something is wrong.
