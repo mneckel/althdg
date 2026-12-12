@@ -1,5 +1,5 @@
 # althdg
-Project for Altitude and Heading. Instant on when you power on the vehicle, gets a fix in a couple seconds. No transmit, no WiFi
+Project for Altitude and Heading. Instant on when you power on the vehicle, gets a fix in a couple seconds. No transmit, no WiFi. This uses a single standalone script (main.py) in the RaspberryPi Pico. In the tzone/ folder is different application, no need for them.
 
 
 # GNSS Nav Display
